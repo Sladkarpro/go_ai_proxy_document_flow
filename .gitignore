@@ -1,0 +1,11 @@
+# Local env files
+.env
+.env.local
+.env.*.local
+
+# Local build artifacts
+/main
+/bin/
+*.test
+*.out
+coverage.out
